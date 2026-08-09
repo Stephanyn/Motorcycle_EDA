@@ -15,7 +15,7 @@ This analysis is organized in two parts:
 1. **[National Trends](#part-1-national-trends)** — the evolution of motorcycle ownership over
    time, and its correlation with traffic volume and gas prices.
 2. **[State-Level Snapshot Comparison, 2018–2024](#part-2-state-level-snapshot-comparison-2018–2024)**
-   *(in progress)* — how per-capita ownership compares across states and what that adds to, or
+   — how per-capita ownership compares across states and what that adds to, or
    complicates, the national picture.
 ## Table of Contents
  
@@ -104,8 +104,6 @@ the data far better than a gas-price or driving-volume story does.
 ---
  
 ## Part 2: State-Level Snapshot Comparison, 2018–2024
- 
-*in progress*
  
 This part asks a narrower version of the same question: **did the national-level increase show up
 broadly across states, and does it hold up once known data quality issues are corrected for?**
